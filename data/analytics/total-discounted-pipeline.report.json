@@ -1,0 +1,86 @@
+{
+  "aggregates": [
+    "RowCount"
+  ],
+  "chart": null,
+  "crossFilters": [],
+  "currency": null,
+  "dashboardSetting": null,
+  "description": null,
+  "detailColumns": [
+    "ROLLUP_DESCRIPTION",
+    "FULL_NAME",
+    "ACCOUNT_NAME",
+    "OPPORTUNITY_NAME",
+    "STAGE_NAME",
+    "FISCAL_QUARTER",
+    "AMOUNT",
+    "EXP_AMOUNT",
+    "PROBABILITY",
+    "AGE",
+    "CLOSE_DATE",
+    "CREATED_DATE",
+    "NEXT_STEP",
+    "LEAD_SOURCE",
+    "TYPE"
+  ],
+  "developerName": "Total_Discounted_Pipeline",
+  "division": null,
+  "folderId": "005ak00000oepobAAA",
+  "groupingsAcross": [],
+  "groupingsDown": [
+    {
+      "dateGranularity": "None",
+      "name": "Opportunity.Approval_Status__c",
+      "sortAggregate": null,
+      "sortOrder": "Asc"
+    }
+  ],
+  "hasDetailRows": false,
+  "hasRecordCount": true,
+  "historicalSnapshotDates": [],
+  "id": "00Oak00000VXVSzEAP",
+  "name": "Total Discounted Pipeline",
+  "paletteColors": [
+    "#126afc",
+    "#0b54ca",
+    "#0c3e99",
+    "#062a6c",
+    "#04153d",
+    "#a0a7fd",
+    "#768bfd"
+  ],
+  "presentationOptions": {
+    "hasStackedSummaries": true
+  },
+  "reportBooleanFilter": null,
+  "reportFilters": [],
+  "reportFormat": "SUMMARY",
+  "reportType": {
+    "label": "Opportunities",
+    "type": "Opportunity"
+  },
+  "saveRoleHierarchy": true,
+  "scope": "organization",
+  "showGrandTotal": true,
+  "showSubtotals": true,
+  "sortBy": [],
+  "standardDateFilter": {
+    "column": "CLOSE_DATE",
+    "durationValue": "CUSTOM",
+    "endDate": null,
+    "startDate": null
+  },
+  "standardFilters": [
+    {
+      "name": "open",
+      "value": "all"
+    },
+    {
+      "name": "probability",
+      "value": ">0"
+    }
+  ],
+  "supportsRoleHierarchy": true,
+  "userOrHierarchyFilterId": null
+}

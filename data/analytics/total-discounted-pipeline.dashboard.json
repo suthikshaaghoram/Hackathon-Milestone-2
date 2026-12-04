@@ -1,0 +1,148 @@
+{
+  "canChangeRunningUser": false,
+  "canUseStickyFilter": true,
+  "chartTheme": "light",
+  "colorPalette": "unity",
+  "components": [
+    {
+      "chartTheme": null,
+      "componentData": 0,
+      "footer": null,
+      "header": "Total Discounted Pipeline",
+      "id": "01aak00000KNGRxAAP",
+      "lastModifiedDate": "2026-12-04T05:13:33Z",
+      "properties": {
+        "aggregates": [
+          {
+            "name": "RowCount"
+          }
+        ],
+        "autoSelectColumns": false,
+        "componentFilters": [],
+        "drillUrl": null,
+        "filterColumns": [],
+        "groupings": [
+          {
+            "inheritedReportSort": null,
+            "name": "Opportunity.Approval_Status__c",
+            "sortAggregate": null,
+            "sortOrder": "Asc"
+          }
+        ],
+        "ignoreDashboardFilters": false,
+        "maxRows": null,
+        "reportFormat": "SUMMARY",
+        "sort": null,
+        "useReportChart": false,
+        "visualizationProperties": {
+          "combineSmallGroups": true,
+          "decimalPrecision": -1,
+          "displayUnits": "auto",
+          "legendPosition": "Right",
+          "showPercentages": false,
+          "showTotal": true,
+          "showValues": true,
+          "sortLegendValues": true
+        },
+        "visualizationType": "Donut"
+      },
+      "reportId": "00Oak00000VXVSzEAP",
+      "title": null,
+      "type": "Report"
+    },
+    {
+      "chartTheme": null,
+      "componentData": 1,
+      "footer": null,
+      "header": "Total Discounted Pipeline",
+      "id": "01aak00000KNG5dAAH",
+      "lastModifiedDate": "2026-12-04T05:13:33Z",
+      "properties": {
+        "aggregates": [
+          {
+            "name": "RowCount"
+          }
+        ],
+        "autoSelectColumns": false,
+        "componentFilters": [],
+        "drillUrl": null,
+        "filterColumns": [],
+        "groupings": [
+          {
+            "inheritedReportSort": null,
+            "name": "Opportunity.Approval_Status__c",
+            "sortAggregate": null,
+            "sortOrder": "Asc"
+          }
+        ],
+        "ignoreDashboardFilters": false,
+        "maxRows": null,
+        "reportFormat": "SUMMARY",
+        "sort": null,
+        "useReportChart": false,
+        "visualizationProperties": {
+          "aggregateVisualizationInfos": [
+            {
+              "axis": "Y",
+              "visualizationType": "Column"
+            }
+          ],
+          "axisRange": {
+            "max": null,
+            "min": null,
+            "rangeType": "auto"
+          },
+          "decimalPrecision": -1,
+          "displayUnits": "auto",
+          "groupByType": "none",
+          "legendPosition": "Bottom",
+          "referenceLineColors": [],
+          "referenceLineValues": [],
+          "showValues": true,
+          "sortLegendValues": true
+        },
+        "visualizationType": "Column"
+      },
+      "reportId": "00Oak00000VXVSzEAP",
+      "title": null,
+      "type": "Report"
+    }
+  ],
+  "dashboardType": "SpecifiedUser",
+  "description": null,
+  "developerName": "iBLAONiHEyhiTXCPnUFeNEDtkEGjlS",
+  "filters": [],
+  "flexTableImplementation": "REPORT_INSTANCE",
+  "folderId": "005ak00000oepobAAA",
+  "folderName": "My Personal Dashboards",
+  "id": "01Zak00000kP6XZEA0",
+  "layout": {
+    "components": [
+      {
+        "colspan": 4,
+        "column": 1,
+        "row": 0,
+        "rowspan": 12
+      },
+      {
+        "colspan": 4,
+        "column": 7,
+        "row": 0,
+        "rowspan": 12
+      }
+    ],
+    "gridLayout": true,
+    "numColumns": 12,
+    "rowHeight": 36
+  },
+  "maxFilterOptions": 50,
+  "name": "Total Discounted Pipeline",
+  "owner": {
+    "displayName": "Team Roshika",
+    "id": "005ak00000oepobAAA"
+  },
+  "runningUser": {
+    "displayName": "Team Roshika",
+    "id": "005ak00000oepobAAA"
+  }
+}

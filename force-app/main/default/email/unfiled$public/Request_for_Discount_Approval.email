@@ -1,0 +1,17 @@
+Dear Manager,
+
+A new discount approval request requires your attention.
+
+Opportunity Details:
+
+Opportunity Name: {!Opportunity.Name}
+Account Name: {!Opportunity.Account}
+Discount Percentage: {!Opportunity.Discount_Percentage__c}%
+Opportunity Owner: {!Opportunity.OwnerFullName}
+Approval Status: Pending Manager Approval
+
+The requested discount falls within the  approval range (15.01%–30%).
+
+Please review the Opportunity and approve or reject the discount request.
+
+Thank you.
